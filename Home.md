@@ -3,7 +3,7 @@ Welcome to the ImagesSlider wiki!
 
 iOS Image Slider with time 
 
-it's easy to use it 
+### it's easy to use it 
 
 Pass Array of image name control and set time to change image
 
